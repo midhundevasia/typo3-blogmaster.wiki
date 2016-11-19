@@ -63,6 +63,7 @@ Enable or disable comment feature globally. The comment form will appear only if
 ### `customTheme` : Custom them settings
 The extension itself contain a basic template, if any one build a theme for the views, you can do the following settings to load those themes instead of our default theme from the `EXT:blogmaster`
 Eg: A TYPO3 `EXT:blogmaster_themes` which provides theme. You can load those themes by settings the typoscript configuration as follows.
+
 	customTheme {
 		ExtensionName = blogmaster_themes # this will be the extension key of the 3party theme
 		ThemeName = Default # This will be the theme name. so in one theme extension you can include multiple themes, by changing this value will switch the theme folder
