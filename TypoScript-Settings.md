@@ -25,6 +25,11 @@ For the additional configuration, you should set the values via TypoScript Setup
 			insertAbove = 0
 			itemsPerPage = 10
 		}
+		
+		meta {
+		   description = Welcome to the blog
+		   keywords = keyword-1,keyword-2
+		}
 	}
 
 
@@ -74,3 +79,7 @@ Eg: A TYPO3 `EXT:blogmaster_themes` which provides theme. You can load those the
 * `pagination.insertBelow` : Insert the pagination below the content area
 * `pagination.insertAbove` : Insert the pagination above the content area
 * `pagination.itemsPerPage` : Items per page
+
+### `meta` : Page meta tag
+* `meta.description` : Default description meta tag for home page
+* `meta.keywords` : Default keywords meta tag for home page
