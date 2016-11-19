@@ -3,7 +3,7 @@ Add the bellow settings in the `'fixedPostVars' => array ()`
 
 Set single post URL configuration.
 
-`
+
     'post' => array (
         array(
             'GETvar' => 'tx_blogmaster_blog[post]',
@@ -20,78 +20,77 @@ Set single post URL configuration.
             ],
         ),
     ),
-`
 
 
 Set URL configuration for category.
 
-`'category' => array (`
-	`array (`
-		`'GETvar' => 'tx_blogmaster_blog[category]',`
-		`'lookUpTable' => [`
-			`'table' => 'tx_blogmaster_domain_model_category',`
-			`'id_field' => 'uid',`
-			`'alias_field' => 'IF(slug!="",slug,title)',`
-			`'useUniqueCache' => 1,`
-			`'useUniqueCache_conf' => [`
-				`'strtolower' => 1,`
-				`'spaceCharacter' => '-',`
-			`],`
-			`'noMatch' => 'bypass',`
-		`],`
-	`),`
-`),`
+    'category' => array (
+		array (
+			'GETvar' => 'tx_blogmaster_blog[category]',
+			'lookUpTable' => [
+				'table' => 'tx_blogmaster_domain_model_category',
+				'id_field' => 'uid',
+				'alias_field' => 'IF(slug!="",slug,title)',
+				'useUniqueCache' => 1,
+				'useUniqueCache_conf' => [
+					'strtolower' => 1,
+					'spaceCharacter' => '-',
+				],
+				'noMatch' => 'bypass',
+			],
+		),
+	)
 
 Set URL configuration for tag.
 
-`'tag' => array (`
-	`array (`
-		`'GETvar' => 'tx_blogmaster_blog[tag]',`
-		`'lookUpTable' => [`
-			`'table' => 'tx_blogmaster_domain_model_tag',`
-			`'id_field' => 'uid',`
-			`'alias_field' => 'IF(slug!="",slug,title)',`
-			`'useUniqueCache' => 1,`
-			`'useUniqueCache_conf' => [`
-				`'strtolower' => 1,`
-				`'spaceCharacter' => '-',`
-			`],`
-			`'noMatch' => 'bypass',`
-		`],`
-	`),`
-`),`
+	'tag' => array (
+		array (
+			'GETvar' => 'tx_blogmaster_blog[tag]',
+			'lookUpTable' => [
+				'table' => 'tx_blogmaster_domain_model_tag',
+				'id_field' => 'uid',
+				'alias_field' => 'IF(slug!="",slug,title)',
+				'useUniqueCache' => 1,
+				'useUniqueCache_conf' => [
+					'strtolower' => 1,
+					'spaceCharacter' => '-',
+				],
+				'noMatch' => 'bypass',
+			],
+		),
+	),
 
 Set URL configuration for archive.
 
-`'archive' => array(`
-	`array(`
-		`'GETvar' => 'tx_blogmaster_blog[year]',`
-	`),`
-	`array(`
-		`'GETvar' => 'tx_blogmaster_blog[month]' ,`
-	`),`
-	`array(`
-		`'GETvar' => 'tx_blogmaster_blog[day]' ,`
-	`),`
-`),`
+	'archive' => array(
+		array(
+			'GETvar' => 'tx_blogmaster_blog[year]',
+		),
+		array(
+			'GETvar' => 'tx_blogmaster_blog[month]' ,
+		),
+		array(
+			'GETvar' => 'tx_blogmaster_blog[day]' ,
+		),
+	),
 
 Set URL configuration for author.
 
-`'author' => array(`
-	`array(`
-		`'GETvar' => 'tx_blogmaster_blog[author]',`
-	`)`
-`),`
+	'author' => array(
+		array(
+			'GETvar' => 'tx_blogmaster_blog[author]',
+		)
+	),
 
 
 Pagination URL
 
-`'postVarSets' => array(`
-	`'_DEFAULT' => array(`
-		`'page' => array(`
-			`array(`
-				`'GETvar' => 'tx_blogmaster_blog[@widget_0][currentPage]',`
-			`),`
-		`)`
-	`),`
-`)`
+	'postVarSets' => array(
+		'_DEFAULT' => array(
+			'page' => array(
+				array(
+					'GETvar' => 'tx_blogmaster_blog[@widget_0][currentPage]',
+				),
+			)
+		),
+	)
