@@ -3,7 +3,7 @@ Add the bellow settings in the `'fixedPostVars' => array ()`
 
 Set single post URL configuration.
 
-`'post' => array (
+(`'post' => array (
 	array(
 		'GETvar' => 'tx_blogmaster_blog[post]',
 		'lookUpTable' => [
@@ -18,7 +18,7 @@ Set single post URL configuration.
 			'noMatch' => 'bypass',
 		],
 	 ),
-`),`
+),`)
 
 
 Set URL configuration for category.
