@@ -1,7 +1,7 @@
 Add the bellow settings in the `'fixedPostVars' => array ()`
 
 
-Set single post URL configuration.
+## Set single post URL configuration.
 
 
     'post' => array (
@@ -22,7 +22,7 @@ Set single post URL configuration.
     ),
 
 
-Set URL configuration for category.
+## Set URL configuration for category.
 
     'category' => array (
 		array (
@@ -41,7 +41,7 @@ Set URL configuration for category.
 		),
 	)
 
-Set URL configuration for tag.
+## Set URL configuration for tag.
 
 	'tag' => array (
 		array (
@@ -60,7 +60,7 @@ Set URL configuration for tag.
 		),
 	),
 
-Set URL configuration for archive.
+## Set URL configuration for archive.
 
 	'archive' => array(
 		array(
@@ -74,7 +74,7 @@ Set URL configuration for archive.
 		),
 	),
 
-Set URL configuration for author.
+## Set URL configuration for author.
 
 	'author' => array(
 		array(
@@ -83,7 +83,7 @@ Set URL configuration for author.
 	),
 
 
-Pagination URL
+## Pagination URL
 
 	'postVarSets' => array(
 		'_DEFAULT' => array(
