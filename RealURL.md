@@ -3,22 +3,22 @@ Add the bellow settings in the `'fixedPostVars' => array ()`
 
 Set single post URL configuration.
 
-`'post' => array (`
-	`array(`
-		`'GETvar' => 'tx_blogmaster_blog[post]',`
-		`'lookUpTable' => [`
-			`'table' => 'tx_blogmaster_domain_model_post',`
-			`'id_field' => 'uid',`
-			`'alias_field' => 'IF(slug!="",slug,title)',`
-			`'useUniqueCache' => 1,`
-			`'useUniqueCache_conf' => [`
-				`'strtolower' => 1,`
-				`'spaceCharacter' => '-',`
-			`],`
-			`'noMatch' => 'bypass',`
-		`],`
-	 `),`
- `),`
+`'post' => array (
+	array(
+		'GETvar' => 'tx_blogmaster_blog[post]',
+		'lookUpTable' => [
+			'table' => 'tx_blogmaster_domain_model_post',
+			'id_field' => 'uid',
+			'alias_field' => 'IF(slug!="",slug,title)',
+			'useUniqueCache' => 1,
+			'useUniqueCache_conf' => [
+				'strtolower' => 1,
+				'spaceCharacter' => '-',
+			],
+			'noMatch' => 'bypass',
+		],
+	 ),
+`),`
 
 
 Set URL configuration for category.
