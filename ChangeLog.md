@@ -1,1 +1,14 @@
-coming soon...
+
+
+## 1.0.2
+- Added Read more link in the RTE
+- Added new viewhelper `<blog:render object="{post}" field="content"/>`
+
+## 1.0.1
+- Fixed composer attributes issues
+- Cleared unwanted codes from Flexform
+- Fixed issues in the page meta tags
+- Added backend page layout preview 
+
+## 1.0.0
+- Initial version
