@@ -1,4 +1,5 @@
-
+## 1.0.3
+- Fixed setKeywords function error on singleview
 
 ## 1.0.2
 - Added Read more link in the RTE
