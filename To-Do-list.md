@@ -1,1 +1,14 @@
-coming soon...
+## Editor
+- Shortcode previews on editor
+- Gallery Shortcode 
+
+## Settings Module
+- Interface to override the TypoScript settings values and more features
+
+## Widgets
+- Recent Comments
+- Pages
+
+## User Administration
+
+## Caching
