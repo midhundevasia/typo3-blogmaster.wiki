@@ -5,6 +5,7 @@
 - Added RSS Feed for comments
 - Fixed bugs in the page header tags
 - New format will be `<blog:widget.box title="">`
+- New TypoScript configuration options added
 
 ## 1.0.3
 - Fixed setKeywords function error on singleview
