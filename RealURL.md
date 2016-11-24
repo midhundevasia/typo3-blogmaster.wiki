@@ -94,3 +94,16 @@ Add the bellow settings in the `'fixedPostVars' => array ()`
 			)
 		),
 	)
+
+## Feed URL
+Setup a feed url you should enable that via Typoscript configuration. `plugin.tx_blogmaster.settings.enableFeed`
+	'feed' => array (
+		array (
+			'GETvar' => 'tx_blogmaster_blog[service][feed]',
+		),
+	),
+	'comments' => array(
+		array(
+			'GETvar' => 'tx_blogmaster_blog[service][commentsFeed]',
+		)
+	),	
