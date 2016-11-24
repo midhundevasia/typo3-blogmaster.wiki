@@ -1,3 +1,11 @@
+## 1.0.4
+- Compatibility fixes for TYPO3 CMS 8
+- RTE error fixed
+- Added RSS Feed feature for Blog
+- Added RSS Feed for comments
+- Fixed bugs in the page header tags
+- New format will be <blog:widget.box title="">
+
 ## 1.0.3
 - Fixed setKeywords function error on singleview
 
