@@ -96,8 +96,9 @@ Add the bellow settings in the `'fixedPostVars' => array ()`
 	)
 
 ## Feed URL
-Setup a feed url you should enable that via Typoscript configuration. `plugin.tx_blogmaster.settings.enableFeed`
-	'feed' => array (
+Setup a feed url you should enable that via Typoscript configuration. `plugin.tx_blogmaster.settings.enableFeed`. And add the following code under `postVarSets` of the realurl config
+
+    'feed' => array (
 		array (
 			'GETvar' => 'tx_blogmaster_blog[service][feed]',
 		),
@@ -107,3 +108,9 @@ Setup a feed url you should enable that via Typoscript configuration. `plugin.tx
 			'GETvar' => 'tx_blogmaster_blog[service][commentsFeed]',
 		)
 	),	
+
+
+Example URLs are
+
+    site.com/feed
+    site.com/comments/feed
