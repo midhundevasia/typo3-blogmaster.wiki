@@ -30,6 +30,22 @@ For the additional configuration, you should set the values via TypoScript Setup
 		   description = Welcome to the blog
 		   keywords = keyword-1,keyword-2
 		}
+
+    
+		blogTitle = 
+		blogTagline = 
+		titleSeparator = |
+		enableFeeds = 1
+
+                # set the locale for the language changes in the core functions, like datetime
+		locale = en_US
+
+		# Backend settings
+		backend {
+                        # Show the date format in the backend list views
+			dateFormat = F j, Y, g:i a
+		}
+
 	}
 
 
@@ -83,3 +99,23 @@ Eg: A TYPO3 `EXT:blogmaster_themes` which provides theme. You can load those the
 ### `meta` : Page meta tag
 * `meta.description` : Default description meta tag for home page
 * `meta.keywords` : Default keywords meta tag for home page
+
+### `blogTitle` : Blog Title
+This blog title will be appear in all the views. And also used in the Feeds.
+
+### `blogTagline` : Tagline
+A Tagline for the blog, and it will append to the title for some views and also used in the Feeds.
+
+### `titleSeparator` : A seperator
+Seperator for title tags, Eg: `My Blog | Powered by Blogmaster`
+
+### `enableFeeds` : Feed feature status
+Enable or disable Feed feature. When you set this value, you can see the feed links in the header tag.
+There are two types of FEEDs are available, Blog Feed and CommentsFeed.
+
+### `locale` : Locale
+Option for set new locale for your site, Default is `en_US`, when site language other than `en` you should specify that. 
+
+### `backend` : Only for backend
+* `dateFormat` : Show the date format in the backend list views 
+eg: `F j, Y, g:i a` will result `March 10, 2001, 5:16 pm` for [more formats you should check here](http://php.net/manual/en/function.date.php)
