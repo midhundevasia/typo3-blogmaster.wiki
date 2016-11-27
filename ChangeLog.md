@@ -1,3 +1,7 @@
+## 1.0.5
+- Bugfixes & Documentation images added
+- TYPO3 CMS 8 Compactibility Viewhelpers added
+
 ## 1.0.4
 - Compatibility fixes for TYPO3 CMS 8
 - RTE error fixed
