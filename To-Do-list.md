@@ -16,3 +16,6 @@
 ## Caching
 
 ## More Hooks and Services
+
+## Feed
+- Feed for Category, Tag, and other listing 
