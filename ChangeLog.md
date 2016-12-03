@@ -1,3 +1,13 @@
+## 1.0.6
+- Added Comment Reply feature
+- Added Post schedule feature
+- Comment submission message bugfixes
+- [TASK] File preview added after selecting an image in the Post edit view
+- OpenGraph Protocol implemented
+- Realurl hooks bugfixes
+- List view of Posts and Comments are updated
+- [TASK] Translation
+
 ## 1.0.5
 - Bugfixes & Documentation images added
 - TYPO3 CMS 8 Compactibility Viewhelpers added
