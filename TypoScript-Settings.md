@@ -37,15 +37,23 @@ For the additional configuration, you should set the values via TypoScript Setup
 		titleSeparator = |
 		enableFeeds = 1
 
-                # set the locale for the language changes in the core functions, like datetime
+		# set the locale for the language changes in the core functions, like datetime
 		locale = en_US
+		timezone = Europe/Berlin
 
 		# Backend settings
 		backend {
-                        # Show the date format in the backend list views
+			# Show the date format in the backend list views
 			dateFormat = F j, Y, g:i a
 		}
 
+		enableOpenGraph = 1
+		facebook {
+			appId =
+			admins =
+		}
+
+		defaultCommentStatus = pending
 	}
 
 
@@ -119,3 +127,15 @@ Option for set new locale for your site, Default is `en_US`, when site language 
 ### `backend` : Only for backend
 * `dateFormat` : Show the date format in the backend list views 
 eg: `F j, Y, g:i a` will result `March 10, 2001, 5:16 pm` for [more formats you should check here](http://php.net/manual/en/function.date.php)
+
+
+### `enableOpenGraph` : Enable opengraph protocol
+
+### `facebook`.`appId`, `facebook`.`admins` : For Opengraph
+
+### `defaultCommentStatus` : Default comment status
+possible values are `pending`, `publish`, `spam`
+
+### `timezone` : timezone for PHP and JavaScript
+You should add this value that match with your server timezone value 
+Eg: `timezone = Europe/Berlin`
